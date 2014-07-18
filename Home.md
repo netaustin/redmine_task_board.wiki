@@ -1,8 +1,8 @@
-How to install Redmine_Task_Board Plugin
+How to install the Redmine_Task_Board Plugin
 
 Plugin From AleyInteractive: http://www.alleyinteractive.com/blog/alley-redmine-taskboard/
 
-`Environment:`
+`Test in this Environment:`
   `Redmine version                2.5.1.stable`
   `Ruby version                   1.9.3-p0 (2011-10-30) [x86_64-linux]`
   `Rails version                  3.2.17`

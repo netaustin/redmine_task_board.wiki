@@ -36,4 +36,4 @@ https://github.com/netaustin/redmine_task_board
 
 9. Drag the statuses under Available Statuses into their corresponding columns as you see fit, (you can drag multiple statuses to group tickets/tasks in that column), click Save Changes
 
-10. Now you can go to the Task Board section to view all your tickets/tasks separated into a Kaban style board.
+10. Now you can go to the Task Board section to view all your tickets/tasks separated into a Kanban style board.
